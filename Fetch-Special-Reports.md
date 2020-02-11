@@ -1,9 +1,9 @@
-## Select Vendors
+**Select Vendors**
 
-## Select Report Type
+**Select Report Type**
 
-## Parameters/Attributes
+**Parameters/Attributes**
 
-## Year selectors
+**Year selectors**
 
-## Fetch button
+**Fetch button**
