@@ -2,10 +2,10 @@
 
 ### Index:
 
-* Manage Vendors
-* Fetch Reports
-* Fetch Special Reports
-* Import File
+* [Manage Vendors](https://github.com/CS-4820-Library-Project/Libly/wiki/Manage-Vendors)
+* [Fetch Reports](https://github.com/CS-4820-Library-Project/Libly/wiki/Fetch-Reports)
+* [Fetch Special Reports](https://github.com/CS-4820-Library-Project/Libly/wiki/Fetch-Special-Reports)
+* [Import File](https://github.com/CS-4820-Library-Project/Libly/wiki/Import-File)
 * Search
 * Settings
 
