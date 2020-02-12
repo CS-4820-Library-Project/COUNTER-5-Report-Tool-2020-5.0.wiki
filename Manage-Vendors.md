@@ -19,7 +19,6 @@ The checkbox "Local only vendor" can be checked to signal that this vendor is us
 
 * Add a new vendor opens a separate window asking the user to enter all the data they have in order to create the new vendor profile. 
 
-***
 
 
 
