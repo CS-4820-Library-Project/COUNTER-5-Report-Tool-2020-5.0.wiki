@@ -11,7 +11,7 @@ This is a list of any vendors that have previously been added
 If a vendor is selected in the list on the left. The vendor's information will be shown here. These fields correspond to all possible pieces of information that you may have for a vendor. 
 Name is the only required field for a vendor.
 
-The checkbox "Local only vendor" can be checked to signal that this vendor is used only for file imports and is not going to be used to fetch data from a vendor. 
+**"Local only vendor" checkbox** can be checked to signal that this vendor is used only for file imports and is not going to be used to fetch data from a vendor. 
 
 * Save Changes: Saves the above text fields to the selected vendor
 * Undo Changes: Reloads the Vendor details that are currently saved
