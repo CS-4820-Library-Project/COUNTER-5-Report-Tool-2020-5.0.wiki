@@ -1,5 +1,5 @@
 ## Fetch All Reports
-This section is used to retrieve every report from every vendor you have entered for the selected year.
+This section is used to retrieve every report available from every vendor you have entered, for the selected year.
 
 * The year selector box, selects the year of reports that will be retrieved
 * Fetch All Reports button, retrieves all reports
