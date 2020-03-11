@@ -14,3 +14,9 @@ The new OR row will have all of the same fields as the initial query. The two qu
 The new AND row has all the same fields as the initial query. These queries will be connected using AND logic, meaning that any results will be narrowed to things that fit both queries. Any results will be saved to the TSV file. 
 
 These two operators can be combined in any manner of ways to create very specific SQL queries if needed. 
+
+Once your query is configured press the "Search" button to save the data into a TSV file. 
+
+**Export Search** lets the user export the search query currently entered into the Search screen as a JSON file. They can then re-use it later without having to re-enter all of the data. 
+
+**Import Search** lets the user load a previously exported search into the program and run or modify it. 
