@@ -3,4 +3,4 @@ The import file page is used to load any report in TSV format into the program. 
 You select the vendor that the report is for, then select the report type, then report year. 
 Finally you select the file itself, and Import Selected File. 
 
-It is important that you enter the correct information as it will be used to convert the file properly, give it the proper name, and send its information to the correct parts of the database. 
+It is important that you enter the correct vendor, report type and date as that information will be used when converting the file in order to give it the proper name and send its information to the correct locations in the database. 
