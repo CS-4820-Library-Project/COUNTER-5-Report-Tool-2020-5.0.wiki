@@ -10,8 +10,8 @@ Select the Vendor you are interested in, and the corresponding data to retrieve.
 
 The chart type allows you to customize and create different styles of graph. 
 
-Customize Chart is where you enter a filename as well as any titles you would like shown on the chart itself.
-
+Customize Chart is where you enter a filename.
+You can also enter a chart title or axis labels if you want them. 
 
 
 
