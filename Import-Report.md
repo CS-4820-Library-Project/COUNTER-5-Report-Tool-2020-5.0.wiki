@@ -1,4 +1,4 @@
-The import file page is used to load any report in TSV format into the program. This is useful as the data from that report will be populated into the database. This means that you can then search for data and include all reports even if they weren't originally generated within the program. 
+The import report page is used to load any report in TSV format into the program. This is useful as the data from that report will be populated into the database. This means that you can then search for data and include reports that may not have originally been fetched 
 
 You select the vendor that the report is for, then select the report type, then report year. 
 Finally you select the file itself, and Import Selected File. 
