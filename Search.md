@@ -1,23 +1,33 @@
-The search page is connected to an SQLite database that stores all of the report data that has been fetched. Through the interface provided you can create an SQL query as simple or advanced as you need and it will retrieve the relevant data and return it as a TSV file. 
+The search page is connected to an SQLite database that stores all of the report data that has been fetched. Through the interface provided you can create a query as simple or advanced as you need and it will retrieve the relevant data and return it as a TSV file. The queries in this tool are structured in Product of Sum (POS) form, which means that it is a set separated by **and** operators of sets of conditions separated by **or** operators.
 
-## Structuring an SQL query
-Select a report type, and year range. This will inform the query what data to work with. 
-From there select a **field** to search on. 
-Then select the **comparison operator**, and finally enter your **value**. 
+## Structuring a query
 
-This will look something like: **_database LIKE 19th%_**
+Select a report type.
 
-## OR, AND operators
-Any additional queries added will work with the same dataset defined at the top of the page. 
-The new OR row will have all of the same fields as the initial query. The two queries will be connected using OR logic, this means that the results will contain anything retrieved by the 1st query OR the 2nd query and save the data into the TSV file.
+Select a year range (start year and end year).
 
-The new AND row has all the same fields as the initial query. These queries will be connected using AND logic, meaning that any results will be narrowed to things that fit both queries. Any results will be saved to the TSV file. 
+For each condition you must select a **field**, **comparison operator**, and **value**. For example, choosing "database", "LIKE", and "example" would add the condition "database LIKE "example"" to the SQL query sent to the database.
 
-These two operators can be combined in any manner of ways to create very specific SQL queries if needed. 
+To add a condition at the **or** level, click the appropriate **Add "Or" Clause** button. To add a set of conditions at the **and** level, click the **Add "And" Clause** button.
 
-Once your query is configured press the "Search" button to save the data into a TSV file. 
+To remove a condition at the **or** level, click the appropriate **Remove "Or" Clause** button. To remove a set of conditions at the **and** level, click the appropriate **Remove "And" Clause** button.
 
-## Saving your search 
-**Export Search** lets the user export the search query currently entered into the Search screen as a JSON file. They can then re-use it later without having to re-enter all of the data. 
+You can choose whether to open the results, open the folder the results are saved in, both, or neither, by selecting the appropriate radio button.
 
-**Import Search** lets the user load a previously exported search into the program and run or modify it. 
+Once your query is configured press the **Search** button to save the data into a TSV file. 
+
+## Saving your search
+
+**Export Search** lets the user export the search query currently entered into the Search screen to a JSON file. They can then re-use it later by importing it without having to re-enter the query manually.
+
+**Import Search** lets the user load a previously exported search into the program and run or modify it.
+
+## A few notes about the parameters of a condition
+
+The comparison operator **<>** is the "not equal to" operator.
+
+The **LIKE** and **\=** comparison operators have some differences; the most important are that **LIKE** supports the wildcards **\_** (a single character) and **\%** (zero or more characters), and that **LIKE** is case insensitive on the ASCII character set. The same applies for the **<>** and **NOT LIKE** comparison operators.
+
+The type of input allowed for a field is shown above the value parameter box. These can be **Text**, **Integer**, or **Real** (decimal values).
+
+The special comparison operators **IS NULL** and **IS NOT NULL** disable the value parameter. They will check if the value in the database is null (missing), which is different from being 0 or the empty string.
