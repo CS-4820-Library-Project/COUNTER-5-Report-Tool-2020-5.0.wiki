@@ -8,9 +8,9 @@ Select a year range (start year and end year).
 
 For each condition you must select a **field**, **comparison operator**, and **value**. For example, choosing "database", "LIKE", and "example" would add the condition "database LIKE "example"" to the SQL query sent to the database.
 
-To add a condition at the **or** level, click the appropriate **Add "Or" Clause** button. To add a set of conditions at the **and** level, click the **Add "And" Clause** button.
+To add a condition at the **or** level, click the appropriate **Add "Or"** button. To add a set of conditions at the **and** level, click the **Add "And"** button.
 
-To remove a condition at the **or** level, click the appropriate **Remove "Or" Clause** button. To remove a set of conditions at the **and** level, click the appropriate **Remove "And" Clause** button.
+To remove a condition at the **or** level, click the appropriate **Remove "Or"** button. To remove a set of conditions at the **and** level, click the appropriate **Remove "And"** button.
 
 You can choose whether to open the results, open the folder the results are saved in, both, or neither, by selecting the appropriate radio button.
 
