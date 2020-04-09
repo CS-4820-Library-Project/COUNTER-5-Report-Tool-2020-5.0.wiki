@@ -6,12 +6,11 @@ By selecting a report type the page will modify to ask you for the appropriate d
 
 When selecting a year, make sure that the data you are looking for has already been added into the database either by fetching the reports or importing them. 
 
-Select the Vendor you are interested in, and the corresponding data to retrieve. Finally select the Metric_Type corresponding to the metric you want to chart. 
+You can select the type of chart you want from Chart Type followed by Calculation Type. Calculation Type is the type of data you want to retrieve and represent in the chart.
 
-The chart type allows you to customize and create different styles of graph. 
+You should also write a name for the file(file name) and Libly goes even further by allowing you to customize your chart by entering Chart Title, Horizontal Axis Title and Vertical Axis Title.
 
-Customize Chart is where you enter a filename.
-You can also enter a chart title or axis labels if you want them. 
+Select the Vendor you are interested in, and the corresponding data to retrieve. Finally select the Metric_Type corresponding to the metric you want to chart.
 
 
 
