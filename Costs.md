@@ -8,7 +8,7 @@ Select a vendor.
 
 Select a year.
 
-Select a name (for DR, database; for IR, item; for PR, platform; for TR, title).
+Select a name (for DR, database; for IR, item; for PR, platform; for TR, title). Names that already have costs data for the selected year appear in bold.
 
 * Enter the cost in the original currency (capped at 999999999.99).
 
