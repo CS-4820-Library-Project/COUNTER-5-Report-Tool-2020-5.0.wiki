@@ -1,9 +1,10 @@
+![Manage Vendors Help Image](https://raw.githubusercontent.com/CS-4820-Library-Project/Libly/master/images/ManageVendorsHelp.png)
+
+
 ## Manage Vendors
 
 This page is used to add a new vendor, or to edit a pre-existing one. 
 
-
-![Manage Vendors Help Image](https://raw.githubusercontent.com/CS-4820-Library-Project/Libly/master/images/ManageVendorsHelp.png)
 
 **Select Vendors**
 This is a list of any vendors that have previously been added
