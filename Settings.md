@@ -1,3 +1,5 @@
+![Settings Image](https://raw.githubusercontent.com/CS-4820-Library-Project/Libly/master/images/SettingsHelp.PNG)
+
 ## General
 
 **Show Debug Messages in Console Window:** Shows the verbose debug messages in the console window of the program. Useful for finding errors.
