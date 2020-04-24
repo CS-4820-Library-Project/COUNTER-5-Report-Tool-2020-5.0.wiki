@@ -1,3 +1,5 @@
+![Fetch Special Reports Help Image](https://raw.githubusercontent.com/CS-4820-Library-Project/Libly/master/images/FetchSpecialReportsHelp.png)
+
 ### Select Vendors
 shows a list of all vendors that have been added. Check all vendors that you would like to retrieve reports for.
 
