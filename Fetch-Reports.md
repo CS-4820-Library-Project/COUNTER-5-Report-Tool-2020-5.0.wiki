@@ -1,4 +1,4 @@
-![Fetch Reports Help Image](https://raw.githubusercontent.com/CS-4820-Library-Project/Libly/master/images/FetchReportsHelp.png)
+![Fetch Reports Help Image](https://raw.githubusercontent.com/CS-4820-Library-Project/COUNTER-5-Report-Tool/master/images/FetchReportsHelp.png)
 
 ## Fetch All Reports
 This section is used to retrieve every report available from every vendor you have entered, for the selected year.
