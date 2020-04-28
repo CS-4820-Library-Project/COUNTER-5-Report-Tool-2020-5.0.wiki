@@ -1,4 +1,4 @@
-![Settings Image](https://raw.githubusercontent.com/CS-4820-Library-Project/Libly/master/images/SettingsHelp.PNG)
+![Settings Image](https://raw.githubusercontent.com/CS-4820-Library-Project/COUNTER-5-Report-Tool/master/images/SettingsHelp.PNG)
 
 ## General
 
