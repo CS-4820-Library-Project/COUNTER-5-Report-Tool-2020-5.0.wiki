@@ -1,4 +1,4 @@
-![Visual Help Image](https://raw.githubusercontent.com/CS-4820-Library-Project/Libly/master/images/VisualHelp.png)
+![Visual Help Image](https://raw.githubusercontent.com/CS-4820-Library-Project/COUNTER-5-Report-Tool/master/images/VisualHelp.png)
 
 The Visual page allows you to create charts or graphs using the information stored in the database. 
 
