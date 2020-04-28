@@ -1,4 +1,4 @@
-![Costs Help Image](https://raw.githubusercontent.com/CS-4820-Library-Project/Libly/master/images/CostsHelp.png)
+![Costs Help Image](https://raw.githubusercontent.com/CS-4820-Library-Project/COUNTER-5-Report-Tool/master/images/CostsHelp.png)
 
 The costs page allows for cost data to be added to or removed from the database. 
 
