@@ -1,4 +1,4 @@
-![Import Report Help Image](https://raw.githubusercontent.com/CS-4820-Library-Project/COUNTER-5-Report-Tool/master/images/importReportsHelp.png)
+![Import Report Help Image](https://github.com/CS-4820-Library-Project/COUNTER-5-Report-Tool/blob/master/images/import-report-updated.png)
 
 The import report page is used to load any report in TSV format into the program. The data from that report will be added to the search database. This means that you can then search for data and include reports that may not have originally been fetched.
 
