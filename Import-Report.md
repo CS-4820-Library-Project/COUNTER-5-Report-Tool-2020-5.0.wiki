@@ -1,6 +1,6 @@
 ![Import Report Help Image](https://github.com/CS-4820-Library-Project/COUNTER-5-Report-Tool/blob/master/images/import-report-updated.png)
 
-The import report page is used to load any report in TSV format into the program. The data from that report will be added to the search database. This means that you can then search for data and include reports that may not have originally been fetched.
+The import report page is used to load a COUNTER-compliant R4 or R5 report in TSV format. The data from that report will be added to the search database. This means that you can then search for data that were not available by SUSHI R5 harvesting.
 
 Vendors must have been added to Manage Vendors, although the only information needed there is the Vendor Name itself. Click the "non-SUSHI Vendor" checkbox when adding vendors that you have added only for use with Import Reports.
 
