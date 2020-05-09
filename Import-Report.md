@@ -18,3 +18,44 @@ Important: Each individual report will overwrite not only the standard view but 
 As both book and journal data feed into the TR master report, if you have both, you need to use the long report type line that lists ALL of the BR and JR reports.  It will properly handle the lack of some of those reports (eg you have a BR2 and BR3 but not a BR1) and combine just the data for the files you select.
 There is no option for uploading JR5 data because the JR5 did not provide monthly breakdowns required in COUNTER 5.
 
+### More about COUNTER 4 conversion:
+There is no way to perfectly convert R4 to R5 as the metrics are different.
+Here are the heuristics used by this program:
+
+**PR conversion:**
+
+* PR1 regular search + federated search = Searches_Platform in both PR and PR_P1 reports
+* Greater (reporting_period_total) of Record_Views OR Report_Clicks = Total_Item_Investigations in PR master
+
+**DR conversion:**
+
+DB1 -> DR_D1
+* Regular Searches = Searches_Regular
+* Searches_federated-and-automated = Searches_Automated
+* Greater (reporting_period_total) of Record_Views OR Report_Clicks = Total_Item_Investigations
+
+DB2  -> DR_D2
+
+* Access denied: concurrent/simultaneous user licence limit exceeded = Limit_Exceeded
+* Access denied: content item not licenced = No_License
+
+**BR conversion:**
+
+* BR1 = TR_B1 Unique_Title_Requests
+* BR2 = TR_B1 Total_Item_Requests
+* BR3 = TR_B2
+* Access denied: concurrent/simultaneous user licence limit exceeded = Limit_Exceeded
+* Access denied: content item not licenced = No_License
+
+There is no R4 equivalent of the TR_B3
+
+**JR conversion:**
+
+* JR1 = TR_J1 Total_Item Requests
+* JR2 -TR_J2
+* Access denied: concurrent/simultaneous user licence limit exceeded = Limit_Exceeded
+* Access denied: content item not licenced = No_License
+
+There is no R4 equivalent of TR_J3
+
+There is no way to convert JR5 into R5 because of the lack of monthly data
