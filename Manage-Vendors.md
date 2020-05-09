@@ -27,7 +27,7 @@ You can put whatever information you like in the Description and Third party pro
 
 * Save Changes: Saves the above text fields to the selected vendor
 * Undo Changes: Reloads the Vendor details that are currently saved
-* Remove Vendor: Deletes the vendor and its accompanying data
+* Remove Vendor: Deletes the vendor from the vendor table. It does NOT delete any report data you have loaded for that vendor in the search database and json and tsv files.
 
 * Add a new vendor opens a separate window asking the user to enter all the data they have in order to create the new vendor profile. 
 
