@@ -13,6 +13,8 @@ For more information about COUNTER 5, see:
 
 This code was initially written by students taking the 2019-2020 CS4810-4820 capstone class at the University of Prince Edward Island, as a group project working with librarian Melissa Belvadi, who is now the primary contact for any further maintenance. It is released with permission of all students involved under the [MIT License for open source software](https://opensource.org/licenses/MIT). Contact and credit information is below.
 
+###Upgrading from 1.0 to 1.1
+The cost tables were restructured for 1.1. If upgrading, follow the directions at the bottom of the Costs page below if you do not want to just export your vendor list and start all over with fresh Fetches and Imports in another folder location.
 
 ### Index:
 
