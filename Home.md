@@ -16,7 +16,7 @@ This code was initially written by students taking the 2019-2020 CS4810-4820 cap
 ## Upgrading from 1.0 to 1.1
 The cost tables were restructured for 1.1. If upgrading, follow the directions at the bottom of the Costs page below if you do not want to just export your vendor list and start all over with fresh Fetches and Imports in another folder location.
 
-### Index:
+## Index:
 
 * [Manage Vendors](https://github.com/CS-4820-Library-Project/Libly/wiki/Manage-Vendors)
 * [Fetch Reports](https://github.com/CS-4820-Library-Project/Libly/wiki/Fetch-Reports)
