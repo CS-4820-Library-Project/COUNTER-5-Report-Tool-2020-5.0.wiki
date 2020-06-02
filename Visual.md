@@ -33,18 +33,18 @@ If you choose the Top # calculation, the data will be calculated for the entire 
 If you choose "yearly" or "cost ratio" and a date range that begins with a month other than January, and includes more than 12 months, the tool will define a "year" as 12-month increments starting with the month you chose. For instance, if you choose July 2017 - June 2019 and to do a "yearly" report, you will get two data points, representing the aggregate of July 2017-June 2018 and then July 2018-June 2019. It is highly recommended that in such situations, you choose an end month that completes a 12 month "cycle" as otherwise the last data point may look artificially low (or have an artificially high cost ratio) as it does not include as many months as the others.
 
 If you have added Cost data and are choosing Cost Ratio as your calculation type, your date range does not need to align with the cost (e.g. subscription) cycles, as the system will calculate every month separately and will not attempt to include missing cost data in its calculation (will not treat it as zero cost). However, because COUNTER 5 does not distinguish a lack of usage (zero usage) from a lack of reporting data (unharvested or not available) the same is not true for when the usage data is not available. Here is a summary of the logic used when handling overlapping date ranges where either cost data or usage data is missing for parts of the range requested in a cost ratio calculation chart:
-IF [ cost data and non-zero usage data for every month in date range]
-   THEN [normal calculation and display rules apply]
-ELSEIF [no cost data for entire user-selected date range]
-   THEN [show "NO RATIO" in the cost per metric column and "NO COST DATA" in total cost cell in table]
-ELSEIF [no cost data for an entire 12-month cycle that aligns with user selected date range of 12 months or more]
-   THEN[show "NO RATIO" in the cost per metric column and "NO COST DATA" in total cost cell in table]
-ELSEIF[cost data is missing for one or more months within the 12-month cycle regardless of whether there is usage or not for those same months]
-   THEN [don't count those months in either the cost or usage calculations but have actual numbers in all columns for the data you do use]
-ELSEIF [cost data is present for all months in cycle but usage data is missing for some of those months]
-   THEN [count all months towards cost and the missing months count as zero usage towards a full 12-month calculation of the ratio so all three columns have normal numbers]
-ELSEIF [cost data is present for some or all of the months but there is no usage data for the entire cycle, which would result in division by zero]
-   THEN [print "NO RATIO" in the cost per metric column, the normal total cost in that column, and "NO USAGE" in the metric column of that row]
+IF [ cost data and non-zero usage data for every month in date range]\
+   THEN [normal calculation and display rules apply]\
+ELSEIF [no cost data for entire user-selected date range]\
+   THEN [show "NO RATIO" in the cost per metric column and "NO COST DATA" in total cost cell in table]\
+ELSEIF [no cost data for an entire 12-month cycle that aligns with user selected date range of 12 months or more]\
+   THEN[show "NO RATIO" in the cost per metric column and "NO COST DATA" in total cost cell in table]\
+ELSEIF[cost data is missing for one or more months within the 12-month cycle regardless of whether there is usage or not for those same months]\
+   THEN [don't count those months in either the cost or usage calculations but have actual numbers in all columns for the data you do use]\
+ELSEIF [cost data is present for all months in cycle but usage data is missing for some of those months]\
+   THEN [count all months towards cost and the missing months count as zero usage towards a full 12-month calculation of the ratio so all three columns have normal numbers]\
+ELSEIF [cost data is present for some or all of the months but there is no usage data for the entire cycle, which would result in division by zero]\
+   THEN [print "NO RATIO" in the cost per metric column, the normal total cost in that column, and "NO USAGE" in the metric column of that row]\
 
 ## Add Chart Title text (optional)
 
